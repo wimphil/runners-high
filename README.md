@@ -1,2 +1,2 @@
 # runners-high
-A deeper analysis of running strava data
+A project to predict race times for runners.
